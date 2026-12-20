@@ -1,0 +1,11 @@
+{
+  "baseUrl": "https://demo.oneflow.com.ua",
+  "gtmId": "GTM-XXXXXXX",
+  "instagram": "nikita_oneflow",
+  "telegram": "One_Floww",
+  "oneflowUrl": "https://oneflow.com.ua/",
+  "conceptDays": 30,
+  "discountSlotsLeft": 5,
+  "discountText": "Перші пʼять клієнтів — знижка 20% в обмін на відгук",
+  "demoFormNote": "Це демо-форма: у робочій версії заявка одразу надходить вам. Зараз нікуди нічого не надіслано."
+}
