@@ -1,1 +1,111 @@
-test
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Тест аналітики — OneFlow</title>
+  <script>
+    (function () {
+      var OF = { slug: 'test', expires: '' };
+      var internal = false;
+      try {
+        var p = new URLSearchParams(location.search);
+        if (p.get('of_internal') === '1') localStorage.setItem('of_internal', '1');
+        if (p.get('of_internal') === '0') localStorage.removeItem('of_internal');
+        internal = localStorage.getItem('of_internal') === '1';
+      } catch (e) {}
+      var expired = !!OF.expires && Date.now() > new Date(OF.expires + 'T23:59:59+02:00').getTime();
+      OF.expired = expired;
+      OF.internal = internal;
+      window.OF = OF;
+      window.dataLayer = window.dataLayer || [];
+      window.dataLayer.push({
+        concept_slug: OF.slug,
+        concept_status: expired ? 'expired' : 'active',
+        traffic_type: internal ? 'internal' : undefined
+      });
+    })();
+  </script>
+  <!-- Google Tag Manager -->
+  <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+  new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+  j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+  'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+  })(window,document,'script','dataLayer','GTM-P9BX7W83');</script>
+  <!-- End Google Tag Manager -->
+  <style>
+    body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; color: #1a1a1a; background: #fafafa; }
+    .bar { position: sticky; top: 0; display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 10px 16px; background: #111; color: #fff; font-size: 14px; }
+    .bar a { color: #fff; }
+    main { max-width: 640px; margin: 0 auto; padding: 24px 16px 80px; }
+    section { padding: 24px 0; border-bottom: 1px solid #e5e5e5; }
+    .btns { display: flex; flex-wrap: wrap; gap: 10px; }
+    .btns a, button { display: inline-block; padding: 12px 16px; border-radius: 8px; background: #111; color: #fff; text-decoration: none; border: 0; font: inherit; cursor: pointer; }
+    .spacer { height: 2400px; background: linear-gradient(#fafafa, #e9e9e9); display: grid; place-items: center; color: #555; }
+    label { display: block; margin-top: 8px; }
+    input { display: block; width: 100%; box-sizing: border-box; padding: 12px; margin: 6px 0 12px; border: 1px solid #bbb; border-radius: 8px; font: inherit; }
+    .ok { color: #0a6b2a; font-weight: 600; }
+  </style>
+</head>
+<body>
+  <!-- Google Tag Manager (noscript) -->
+  <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-P9BX7W83"
+  height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+  <!-- End Google Tag Manager (noscript) -->
+
+  <div class="bar">
+    <span>Тестова сторінка аналітики OneFlow</span>
+    <a href="https://ig.me/m/nikita_oneflow" target="_blank" rel="noopener" data-of-cta="bar">Обговорити</a>
+  </div>
+
+  <main>
+    <section>
+      <h1>Тест аналітики</h1>
+      <p>Внутрішній трафік: <strong id="internal">—</strong></p>
+      <p>Статус концепту: <strong id="status">—</strong></p>
+    </section>
+
+    <section>
+      <h2>Контакти бізнесу (data-of-contact)</h2>
+      <div class="btns">
+        <a href="tel:+380000000000" data-of-contact="tel">Подзвонити</a>
+        <a href="viber://chat?number=%2B380000000000" data-of-contact="viber">Viber</a>
+        <a href="https://t.me/One_Floww" target="_blank" rel="noopener" data-of-contact="telegram">Telegram</a>
+        <a href="https://instagram.com/nikita_oneflow" target="_blank" rel="noopener" data-of-contact="instagram">Instagram</a>
+        <a href="https://www.google.com/maps/search/?api=1&amp;query=Kyiv" target="_blank" rel="noopener" data-of-contact="maps">Маршрут</a>
+      </div>
+    </section>
+
+    <section>
+      <h2>Демо-форма</h2>
+      <form id="demo-form">
+        <label for="name">Ім'я</label>
+        <input id="name" name="name" autocomplete="off" value="Тест">
+        <button type="submit">Надіслати</button>
+        <p id="form-result" class="ok" hidden>Демо: у повній версії заявка прийде власнику в Telegram. Нікуди нічого не надіслано.</p>
+      </form>
+    </section>
+
+    <div class="spacer">↓ прокрути до кінця ↓</div>
+
+    <section>
+      <h2>Кнопки OneFlow (data-of-cta)</h2>
+      <div class="btns">
+        <a href="https://ig.me/m/nikita_oneflow" target="_blank" rel="noopener" data-of-cta="primary">Обговорити концепт</a>
+        <a href="https://oneflow.com.ua/" target="_blank" rel="noopener" data-of-cta="secondary">Про OneFlow</a>
+      </div>
+    </section>
+  </main>
+
+  <script>
+    document.getElementById('internal').textContent = window.OF && OF.internal ? 'так' : 'ні';
+    document.getElementById('status').textContent = window.OF && OF.expired ? 'expired' : 'active';
+    document.getElementById('demo-form').addEventListener('submit', function (e) {
+      e.preventDefault();
+      window.dataLayer.push({ event: 'of_demo_form_submit' });
+      document.getElementById('form-result').hidden = false;
+    });
+  </script>
+</body>
+</html>
