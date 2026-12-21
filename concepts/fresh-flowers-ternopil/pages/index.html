@@ -12,21 +12,22 @@
 
 <main class="home">
   <section class="hero" aria-labelledby="hero-title">
-    <div class="hero__media">
-      <picture>
-        <source media="(min-width: 900px)" srcset="~/img/hero-d.webp" width="1600" height="1600">
-        <img src="~/img/hero-m.webp" width="1200" height="1500" alt="Квіткова композиція в рожевій капелюшній коробці" fetchpriority="high">
-      </picture>
-      <p class="hero__status"><span class="dot" aria-hidden="true"></span><span class="status" data-of-open-status data-hours="Mo-Su 08:00-20:00">Щодня 08:00–20:00</span></p>
-    </div>
     <div class="hero__text">
+      <p class="hero__status"><span class="dot" aria-hidden="true"></span><span class="status" data-of-open-status data-hours="Mo-Su 08:00-20:00">Щодня 08:00–20:00</span></p>
       <h1 id="hero-title">Букети з&nbsp;доставкою по&nbsp;Тернополю</h1>
-      <p class="hero__lead">Понад 150 букетів і&nbsp;композицій з&nbsp;цінами — від 800 до 18&nbsp;500&nbsp;грн. Курʼєр везе й&nbsp;по області.</p>
-      <div class="hero__actions">
-        <a class="btn" href="#budget">Обрати букет за&nbsp;бюджетом</a>
-        <a class="link" href="~/katalog/">Увесь каталог</a>
+      <div class="hero__side">
+        <p class="hero__lead">Понад 150 букетів і&nbsp;композицій з&nbsp;цінами — від 800 до 18&nbsp;500&nbsp;грн. Курʼєр везе й&nbsp;по області.</p>
+        <div class="hero__actions">
+          <a class="btn" href="#budget">Обрати букет за&nbsp;бюджетом</a>
+          <a class="link" href="~/katalog/">Увесь каталог</a>
+        </div>
       </div>
     </div>
+    <ul class="hero__shots" aria-label="Категорії каталогу">
+      <li><a href="~/katalog/?f=box"><img src="~/img/hero-1.webp" width="1000" height="1000" alt="Квіткова композиція з піоновидних троянд у рожевій коробці" fetchpriority="high"><span>Композиції в&nbsp;коробці</span></a></li>
+      <li><a href="~/katalog/"><img src="~/img/hero-2.webp" width="1000" height="1000" alt="Авторський міксований букет у рожево-бордових відтінках" loading="lazy" decoding="async"><span>Авторські букети</span></a></li>
+      <li><a href="~/katalog/?f=roses"><img src="~/img/hero-3.webp" width="1000" height="1000" alt="Монобукет рожевих троянд" loading="lazy" decoding="async"><span>Монобукети з&nbsp;троянд</span></a></li>
+    </ul>
   </section>
 
   <section class="budget" id="budget" aria-labelledby="budget-title">
@@ -238,17 +239,6 @@
       <li><a href="~/katalog/?f=tulips">Тюльпани</a></li>
       <li><a href="~/katalog/?f=box">Композиції в&nbsp;коробці</a></li>
     </ul>
-  </section>
-
-  <section class="pair" aria-label="Категорії каталогу">
-    <a class="pair__item" href="~/katalog/">
-      <img src="~/img/kat-monobukety.webp" width="900" height="1200" alt="Монобукет рожевих троянд" loading="lazy" decoding="async">
-      <span class="pair__cap">Монобукети</span>
-    </a>
-    <a class="pair__item" href="~/katalog/">
-      <img src="~/img/kat-miks.webp" width="900" height="1200" alt="Авторський міксований букет у рожево-бордових відтінках" loading="lazy" decoding="async">
-      <span class="pair__cap">Авторські міксовані букети</span>
-    </a>
   </section>
 
   <section class="facts" aria-labelledby="facts-title">

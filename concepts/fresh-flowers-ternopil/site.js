@@ -6,7 +6,7 @@
   var KEY = 'ff-cart';
   var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   var BINS = { '1': [0, 2000], '2': [2001, 4000], '3': [4001, 8000], '4': [8001, 1e9] };
-  var BIN_TEXT = { '1': 'до 2 000 грн', '2': '2 000–4 000 грн', '3': '4 000–8 000 грн', '4': 'від 8 000 грн' };
+  var BIN_TEXT = { '1': 'до\u00a02\u00a0000\u00a0грн', '2': '2\u00a0000–4\u00a0000\u00a0грн', '3': '4\u00a0000–8\u00a0000\u00a0грн', '4': 'від\u00a08\u00a0000\u00a0грн' };
 
   function byId(id) { id = Number(id); for (var i = 0; i < P.length; i++) if (P[i][0] === id) return P[i]; return null; }
   function money(n) { return String(n).replace(/\B(?=(\d{3})+(?!\d))/g, '\u00a0') + '\u00a0грн'; }
@@ -73,7 +73,7 @@
         ladder.forEach(function (x) { x.setAttribute('aria-pressed', x.getAttribute('data-budget') === b ? 'true' : 'false'); });
         items.forEach(function (li) { li.hidden = !inBin(Number(li.getAttribute('data-price')), b); });
         row.scrollLeft = 0;
-        if (all) { all.href = all.href.replace(/\?b=\d/, '?b=' + b); all.textContent = 'Усі букети ' + BIN_TEXT[b] + ' у каталозі'; }
+        if (all) { all.href = all.href.replace(/\?b=\d/, '?b=' + b); var n = 0; items.forEach(function (li) { if (!li.hidden) n++; }); all.textContent = 'Усі ' + n + ' ' + plural(n) + ' ' + (b === '2' || b === '3' ? 'за ' : '') + BIN_TEXT[b] + ' у каталозі'; }
       };
       if (animate) swap(apply); else apply();
     };
