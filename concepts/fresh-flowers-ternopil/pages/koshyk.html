@@ -1,0 +1,76 @@
+<header class="hd">
+  <div class="hd__in">
+    <a class="hd__logo" href="~/" aria-label="Fresh Flowers, головна"><img src="~/img/logo.webp" width="173" height="101" alt="Fresh Flowers, студія квітів"></a>
+    <nav class="hd__nav" aria-label="Меню">
+      <a href="~/katalog/">Каталог</a>
+      <a href="~/dostavka/" class="hd__wide">Доставка й оплата</a>
+    </nav>
+    <a class="hd__tel" href="tel:+380678000797" data-of-contact="tel" aria-label="Подзвонити: +38 067 8000-797"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M5 3h3.2l1.6 4.4-2.1 1.3a12 12 0 0 0 5.6 5.6l1.3-2.1L19 13.8V17a2 2 0 0 1-2 2A14 14 0 0 1 3 5a2 2 0 0 1 2-2z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></svg><span class="hd__wide">+38 067 8000-797</span></a>
+    <a class="hd__cart" href="~/koshyk/" aria-current="page" aria-label="Кошик"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M5 8h14l-1.2 12H6.2L5 8z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><path d="M9 8V6.5a3 3 0 0 1 6 0V8" fill="none" stroke="currentColor" stroke-width="1.7"/></svg><span class="hd__wide">Кошик</span><span class="hd__count" data-cart-count>0</span></a>
+  </div>
+</header>
+
+<main class="cart">
+  <h1>Кошик</h1>
+  <div class="cart__grid">
+    <section class="cart__items" aria-labelledby="items-title">
+      <h2 id="items-title" class="vh">Букети в&nbsp;кошику</h2>
+      <ul class="cart__list" id="cart-list"></ul>
+      <div class="cart__empty" id="cart-empty">
+        <p>У&nbsp;кошику поки порожньо.</p>
+        <a class="btn" href="~/katalog/">Перейти до каталогу</a>
+      </div>
+      <p class="cart__total" id="cart-total-row" hidden><span>Разом за&nbsp;букети</span><strong id="cart-total">0&nbsp;грн</strong></p>
+    </section>
+    <section class="co" aria-labelledby="co-title">
+      <h2 id="co-title">Оформлення</h2>
+      <form class="co__form" data-of-demo>
+        <fieldset>
+          <legend>Ваші дані</legend>
+          <div class="field"><label for="c-name">Імʼя</label><input id="c-name" name="name" autocomplete="name" required></div>
+          <div class="field"><label for="c-phone">Телефон</label><input id="c-phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" placeholder="+380" required></div>
+        </fieldset>
+        <fieldset>
+          <legend>Отримувач</legend>
+          <div class="field"><label for="r-name">Імʼя отримувача</label><input id="r-name" name="receiver"></div>
+          <div class="field"><label for="r-phone">Телефон отримувача</label><input id="r-phone" name="receiverPhone" type="tel" inputmode="tel" placeholder="+380"></div>
+        </fieldset>
+        <fieldset>
+          <legend>Як отримати</legend>
+          <div class="filters__chips">
+            <label class="chip"><input type="radio" name="way" value="courier" checked><span>Доставка курʼєром</span></label>
+            <label class="chip"><input type="radio" name="way" value="pickup"><span>Самовивіз</span></label>
+          </div>
+          <div class="field" id="addr-field"><label for="c-addr">Адреса доставки</label><input id="c-addr" name="address" autocomplete="street-address" placeholder="Тернопіль, вулиця, будинок"></div>
+          <div class="field"><label for="c-date">Дата</label><input id="c-date" name="date" type="date"></div>
+        </fieldset>
+        <fieldset>
+          <legend>Оплата</legend>
+          <div class="filters__chips">
+            <label class="chip"><input type="radio" name="pay" value="card" checked><span>Карткою онлайн</span></label>
+            <label class="chip"><input type="radio" name="pay" value="cash"><span>Готівкою курʼєру</span></label>
+          </div>
+          <p class="co__note">Онлайн-оплата через LiqPay: картка, Apple Pay або Приват24.</p>
+        </fieldset>
+        <div class="field"><label for="c-note">Побажання</label><textarea id="c-note" name="note" rows="3"></textarea></div>
+        <button class="btn btn--wide" type="submit">Оформити замовлення</button>
+      </form>
+    </section>
+  </div>
+</main>
+
+<footer class="ft">
+  <div class="ft__in">
+    <a class="ft__logo" href="~/" aria-label="Fresh Flowers, головна"><img src="~/img/logo.webp" width="173" height="101" alt="Fresh Flowers"></a>
+    <nav class="ft__nav" aria-label="Сторінки">
+      <a href="~/katalog/">Каталог</a>
+      <a href="~/dostavka/">Доставка й оплата</a>
+      <a href="~/koshyk/">Кошик</a>
+    </nav>
+    <div class="ft__contacts">
+      <a href="tel:+380678000797" data-of-contact="tel">+38 067 8000-797</a>
+      <a href="https://www.instagram.com/fresh_flowers_/" data-of-contact="instagram">Instagram @fresh_flowers_</a>
+      <p>Щодня 08:00–20:00, доставка по Тернополю та області</p>
+    </div>
+  </div>
+</footer>

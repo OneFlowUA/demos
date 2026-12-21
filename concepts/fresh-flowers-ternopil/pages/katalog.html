@@ -1,0 +1,231 @@
+<header class="hd">
+  <div class="hd__in">
+    <a class="hd__logo" href="~/" aria-label="Fresh Flowers, головна"><img src="~/img/logo.webp" width="173" height="101" alt="Fresh Flowers, студія квітів"></a>
+    <nav class="hd__nav" aria-label="Меню">
+      <a href="~/katalog/" aria-current="page">Каталог</a>
+      <a href="~/dostavka/" class="hd__wide">Доставка й оплата</a>
+    </nav>
+    <a class="hd__tel" href="tel:+380678000797" data-of-contact="tel" aria-label="Подзвонити: +38 067 8000-797"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M5 3h3.2l1.6 4.4-2.1 1.3a12 12 0 0 0 5.6 5.6l1.3-2.1L19 13.8V17a2 2 0 0 1-2 2A14 14 0 0 1 3 5a2 2 0 0 1 2-2z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></svg><span class="hd__wide">+38 067 8000-797</span></a>
+    <a class="hd__cart" href="~/koshyk/" aria-label="Кошик"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M5 8h14l-1.2 12H6.2L5 8z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><path d="M9 8V6.5a3 3 0 0 1 6 0V8" fill="none" stroke="currentColor" stroke-width="1.7"/></svg><span class="hd__wide">Кошик</span><span class="hd__count" data-cart-count>0</span></a>
+  </div>
+</header>
+
+<main class="cat">
+  <div class="cat__head">
+    <h1>Букети й&nbsp;композиції</h1>
+    <p class="cat__count" aria-live="polite"><span data-count>23</span> <span data-count-word>букети</span></p>
+  </div>
+  <div class="filters" role="group" aria-label="Фільтри">
+    <fieldset class="filters__set"><legend>Бюджет, грн</legend><div class="filters__chips"><label class="chip"><input type="radio" name="b" value="0" checked><span>Усі</span></label><label class="chip"><input type="radio" name="b" value="1"><span>до 2&nbsp;000</span></label><label class="chip"><input type="radio" name="b" value="2"><span>2&nbsp;000–4&nbsp;000</span></label><label class="chip"><input type="radio" name="b" value="3"><span>4&nbsp;000–8&nbsp;000</span></label><label class="chip"><input type="radio" name="b" value="4"><span>від 8&nbsp;000</span></label></div></fieldset>
+    <fieldset class="filters__set"><legend>Квіти</legend><div class="filters__chips"><label class="chip"><input type="checkbox" name="f" value="roses"><span>Троянди</span></label><label class="chip"><input type="checkbox" name="f" value="hydrangea"><span>Гортензії</span></label><label class="chip"><input type="checkbox" name="f" value="tulips"><span>Тюльпани</span></label><label class="chip"><input type="checkbox" name="f" value="box"><span>У&nbsp;коробці</span></label></div></fieldset>
+    <div class="filters__sort"><label for="sort">Сортування</label>
+      <select id="sort" name="sort"><option value="asc">Спочатку дешевші</option><option value="desc">Спочатку дорожчі</option></select>
+    </div>
+  </div>
+  <ul class="grid" id="catalog-grid">
+<li class="pi" data-id="74" data-price="800" data-f="roses">
+  <a class="pi__link" href="~/buket/?id=74">
+    <img src="~/img/buket-74.webp" width="900" height="1200" alt="Букет троянд (білий або рожевий) з оформленням" loading="lazy" decoding="async">
+    <span class="pi__name">Букет троянд (білий або рожевий) з оформленням</span>
+  </a>
+  <p class="pi__price">800&nbsp;грн</p>
+  <button class="pi__add" type="button" data-add="74"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M12 5v14M5 12h14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg><span>У кошик</span></button>
+</li>
+<li class="pi" data-id="184" data-price="1400" data-f="hydrangea box">
+  <a class="pi__link" href="~/buket/?id=184">
+    <img src="~/img/buket-184.webp" width="900" height="1200" alt="Квіткова композиція в коробці з гортензією та сезонними квітами" loading="lazy" decoding="async">
+    <span class="pi__name">Квіткова композиція в коробці з гортензією та сезонними квітами</span>
+  </a>
+  <p class="pi__price">1&nbsp;400&nbsp;грн</p>
+  <button class="pi__add" type="button" data-add="184"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M12 5v14M5 12h14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg><span>У кошик</span></button>
+</li>
+<li class="pi" data-id="186" data-price="1500" data-f="roses hydrangea">
+  <a class="pi__link" href="~/buket/?id=186">
+    <img src="~/img/buket-186.webp" width="900" height="1200" alt="Авторський букет з гортензією та французькими трояндами" loading="lazy" decoding="async">
+    <span class="pi__name">Авторський букет з гортензією та французькими трояндами</span>
+  </a>
+  <p class="pi__price">1&nbsp;500&nbsp;грн</p>
+  <button class="pi__add" type="button" data-add="186"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M12 5v14M5 12h14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg><span>У кошик</span></button>
+</li>
+<li class="pi" data-id="77" data-price="1650" data-f="hydrangea">
+  <a class="pi__link" href="~/buket/?id=77">
+    <img src="~/img/buket-77.webp" width="900" height="1200" alt="Яскравий букет з рожевою гортензією та еустомою" loading="lazy" decoding="async">
+    <span class="pi__name">Яскравий букет з рожевою гортензією та еустомою</span>
+  </a>
+  <p class="pi__price">1&nbsp;650&nbsp;грн</p>
+  <button class="pi__add" type="button" data-add="77"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M12 5v14M5 12h14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg><span>У кошик</span></button>
+</li>
+<li class="pi" data-id="70" data-price="1700" data-f="roses">
+  <a class="pi__link" href="~/buket/?id=70">
+    <img src="~/img/buket-70.webp" width="900" height="1200" alt="Ніжний рожевий букет з трояндами та левкоями" loading="lazy" decoding="async">
+    <span class="pi__name">Ніжний рожевий букет з трояндами та левкоями</span>
+  </a>
+  <p class="pi__price">1&nbsp;700&nbsp;грн</p>
+  <button class="pi__add" type="button" data-add="70"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M12 5v14M5 12h14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg><span>У кошик</span></button>
+</li>
+<li class="pi" data-id="44" data-price="1750" data-f="tulips">
+  <a class="pi__link" href="~/buket/?id=44">
+    <img src="~/img/buket-44.webp" width="900" height="1200" alt="Яскравий букет жовто-білих тюльпанів (25 шт.)" loading="lazy" decoding="async">
+    <span class="pi__name">Яскравий букет жовто-білих тюльпанів (25 шт.)</span>
+  </a>
+  <p class="pi__price">1&nbsp;750&nbsp;грн</p>
+  <button class="pi__add" type="button" data-add="44"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M12 5v14M5 12h14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg><span>У кошик</span></button>
+</li>
+<li class="pi" data-id="68" data-price="1800" data-f="roses hydrangea">
+  <a class="pi__link" href="~/buket/?id=68">
+    <img src="~/img/buket-68.webp" width="900" height="1200" alt="Ніжний букет з гортензією та трояндами" loading="lazy" decoding="async">
+    <span class="pi__name">Ніжний букет з гортензією та трояндами</span>
+  </a>
+  <p class="pi__price">1&nbsp;800&nbsp;грн</p>
+  <button class="pi__add" type="button" data-add="68"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M12 5v14M5 12h14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg><span>У кошик</span></button>
+</li>
+<li class="pi" data-id="178" data-price="2000" data-f="roses">
+  <a class="pi__link" href="~/buket/?id=178">
+    <img src="~/img/buket-178.webp" width="900" height="1200" alt="Букет з 9 гілок кущових піоноподібних троянд «Chic Flow»" loading="lazy" decoding="async">
+    <span class="pi__name">Букет з 9 гілок кущових піоноподібних троянд «Chic Flow»</span>
+  </a>
+  <p class="pi__price">2&nbsp;000&nbsp;грн</p>
+  <button class="pi__add" type="button" data-add="178"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M12 5v14M5 12h14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg><span>У кошик</span></button>
+</li>
+<li class="pi" data-id="42" data-price="2000" data-f="tulips">
+  <a class="pi__link" href="~/buket/?id=42">
+    <img src="~/img/buket-42.webp" width="900" height="1200" alt="Ніжний букет біло-рожевих тюльпанів (31 шт.)" loading="lazy" decoding="async">
+    <span class="pi__name">Ніжний букет біло-рожевих тюльпанів (31 шт.)</span>
+  </a>
+  <p class="pi__price">2&nbsp;000&nbsp;грн</p>
+  <button class="pi__add" type="button" data-add="42"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M12 5v14M5 12h14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg><span>У кошик</span></button>
+</li>
+<li class="pi" data-id="182" data-price="2700" data-f="hydrangea">
+  <a class="pi__link" href="~/buket/?id=182">
+    <img src="~/img/buket-182.webp" width="900" height="1200" alt="Авторський букет з фіолетовою гортензією та дельфініумом" loading="lazy" decoding="async">
+    <span class="pi__name">Авторський букет з фіолетовою гортензією та дельфініумом</span>
+  </a>
+  <p class="pi__price">2&nbsp;700&nbsp;грн</p>
+  <button class="pi__add" type="button" data-add="182"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M12 5v14M5 12h14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg><span>У кошик</span></button>
+</li>
+<li class="pi" data-id="171" data-price="2800" data-f="roses">
+  <a class="pi__link" href="~/buket/?id=171">
+    <img src="~/img/buket-171.webp" width="900" height="1200" alt="13 гілок рожевих кущових піоноподібних троянд" loading="lazy" decoding="async">
+    <span class="pi__name">13 гілок рожевих кущових піоноподібних троянд</span>
+  </a>
+  <p class="pi__price">2&nbsp;800&nbsp;грн</p>
+  <button class="pi__add" type="button" data-add="171"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M12 5v14M5 12h14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg><span>У кошик</span></button>
+</li>
+<li class="pi" data-id="123" data-price="3000" data-f="roses hydrangea">
+  <a class="pi__link" href="~/buket/?id=123">
+    <img src="~/img/buket-123.webp" width="900" height="1200" alt="Дофаміновий букет з гортензією та яскравими трояндами" loading="lazy" decoding="async">
+    <span class="pi__name">Дофаміновий букет з гортензією та яскравими трояндами</span>
+  </a>
+  <p class="pi__price">3&nbsp;000&nbsp;грн</p>
+  <button class="pi__add" type="button" data-add="123"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M12 5v14M5 12h14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg><span>У кошик</span></button>
+</li>
+<li class="pi" data-id="81" data-price="3500" data-f="">
+  <a class="pi__link" href="~/buket/?id=81">
+    <img src="~/img/buket-81.webp" width="900" height="1200" alt="Екзотичний букет з антуріумом та калами" loading="lazy" decoding="async">
+    <span class="pi__name">Екзотичний букет з антуріумом та калами</span>
+  </a>
+  <p class="pi__price">3&nbsp;500&nbsp;грн</p>
+  <button class="pi__add" type="button" data-add="81"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M12 5v14M5 12h14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg><span>У кошик</span></button>
+</li>
+<li class="pi" data-id="140" data-price="3600" data-f="roses">
+  <a class="pi__link" href="~/buket/?id=140">
+    <img src="~/img/buket-140.webp" width="900" height="1200" alt="Букет із 35 троянд «Memory Lane»" loading="lazy" decoding="async">
+    <span class="pi__name">Букет із 35 троянд «Memory Lane»</span>
+  </a>
+  <p class="pi__price">3&nbsp;600&nbsp;грн</p>
+  <button class="pi__add" type="button" data-add="140"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M12 5v14M5 12h14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg><span>У кошик</span></button>
+</li>
+<li class="pi" data-id="157" data-price="4000" data-f="roses">
+  <a class="pi__link" href="~/buket/?id=157">
+    <img src="~/img/buket-157.webp" width="900" height="1200" alt="Букет із 19 гілок кущових піоноподібних троянд «Giselle»" loading="lazy" decoding="async">
+    <span class="pi__name">Букет із 19 гілок кущових піоноподібних троянд «Giselle»</span>
+  </a>
+  <p class="pi__price">4&nbsp;000&nbsp;грн</p>
+  <button class="pi__add" type="button" data-add="157"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M12 5v14M5 12h14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg><span>У кошик</span></button>
+</li>
+<li class="pi" data-id="168" data-price="4600" data-f="roses">
+  <a class="pi__link" href="~/buket/?id=168">
+    <img src="~/img/buket-168.webp" width="900" height="1200" alt="Букет із 51 червоної троянди" loading="lazy" decoding="async">
+    <span class="pi__name">Букет із 51 червоної троянди</span>
+  </a>
+  <p class="pi__price">4&nbsp;600&nbsp;грн</p>
+  <button class="pi__add" type="button" data-add="168"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M12 5v14M5 12h14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg><span>У кошик</span></button>
+</li>
+<li class="pi" data-id="29" data-price="4800" data-f="box">
+  <a class="pi__link" href="~/buket/?id=29">
+    <img src="~/img/buket-29.webp" width="900" height="1200" alt="Преміум композиція квітів у коробці в ніжно-рожевих тонах" loading="lazy" decoding="async">
+    <span class="pi__name">Преміум композиція квітів у коробці в ніжно-рожевих тонах</span>
+  </a>
+  <p class="pi__price">4&nbsp;800&nbsp;грн</p>
+  <button class="pi__add" type="button" data-add="29"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M12 5v14M5 12h14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg><span>У кошик</span></button>
+</li>
+<li class="pi" data-id="67" data-price="5700" data-f="hydrangea">
+  <a class="pi__link" href="~/buket/?id=67">
+    <img src="~/img/buket-67.webp" width="900" height="1200" alt="Великий букет з 15-ти гортензій" loading="lazy" decoding="async">
+    <span class="pi__name">Великий букет з 15-ти гортензій</span>
+  </a>
+  <p class="pi__price">5&nbsp;700&nbsp;грн</p>
+  <button class="pi__add" type="button" data-add="67"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M12 5v14M5 12h14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg><span>У кошик</span></button>
+</li>
+<li class="pi" data-id="100" data-price="6500" data-f="roses box">
+  <a class="pi__link" href="~/buket/?id=100">
+    <img src="~/img/buket-100.webp" width="900" height="1200" alt="Композиція в коробці «Серце» з троянд" loading="lazy" decoding="async">
+    <span class="pi__name">Композиція в коробці «Серце» з троянд</span>
+  </a>
+  <p class="pi__price">6&nbsp;500&nbsp;грн</p>
+  <button class="pi__add" type="button" data-add="100"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M12 5v14M5 12h14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg><span>У кошик</span></button>
+</li>
+<li class="pi" data-id="153" data-price="7500" data-f="roses">
+  <a class="pi__link" href="~/buket/?id=153">
+    <img src="~/img/buket-153.webp" width="900" height="1200" alt="Букет із 101 троянди сорту «Jumilia»" loading="lazy" decoding="async">
+    <span class="pi__name">Букет із 101 троянди сорту «Jumilia»</span>
+  </a>
+  <p class="pi__price">7&nbsp;500&nbsp;грн</p>
+  <button class="pi__add" type="button" data-add="153"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M12 5v14M5 12h14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg><span>У кошик</span></button>
+</li>
+<li class="pi" data-id="149" data-price="8500" data-f="roses">
+  <a class="pi__link" href="~/buket/?id=149">
+    <img src="~/img/buket-149.webp" width="900" height="1200" alt="Преміум букет із півоній та кущових троянд" loading="lazy" decoding="async">
+    <span class="pi__name">Преміум букет із півоній та кущових троянд</span>
+  </a>
+  <p class="pi__price">8&nbsp;500&nbsp;грн</p>
+  <button class="pi__add" type="button" data-add="149"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M12 5v14M5 12h14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg><span>У кошик</span></button>
+</li>
+<li class="pi" data-id="190" data-price="12000" data-f="roses hydrangea">
+  <a class="pi__link" href="~/buket/?id=190">
+    <img src="~/img/buket-190.webp" width="900" height="1200" alt="Розкішний букет з гортензіями та піоноподібними трояндами" loading="lazy" decoding="async">
+    <span class="pi__name">Розкішний букет з гортензіями та піоноподібними трояндами</span>
+  </a>
+  <p class="pi__price">12&nbsp;000&nbsp;грн</p>
+  <button class="pi__add" type="button" data-add="190"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M12 5v14M5 12h14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg><span>У кошик</span></button>
+</li>
+<li class="pi" data-id="155" data-price="18500" data-f="roses">
+  <a class="pi__link" href="~/buket/?id=155">
+    <img src="~/img/buket-155.webp" width="900" height="1200" alt="Букет із 101 кущової піоноподібної троянди «Mervelous Bubbles»" loading="lazy" decoding="async">
+    <span class="pi__name">Букет із 101 кущової піоноподібної троянди «Mervelous Bubbles»</span>
+  </a>
+  <p class="pi__price">18&nbsp;500&nbsp;грн</p>
+  <button class="pi__add" type="button" data-add="155"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M12 5v14M5 12h14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg><span>У кошик</span></button>
+</li>
+  </ul>
+  <div class="cat__empty" id="cat-empty" hidden>
+    <p>За&nbsp;цими фільтрами букетів немає.</p>
+    <button class="btn btn--ghost" type="button" id="cat-reset">Скинути фільтри</button>
+  </div>
+</main>
+
+<footer class="ft">
+  <div class="ft__in">
+    <a class="ft__logo" href="~/" aria-label="Fresh Flowers, головна"><img src="~/img/logo.webp" width="173" height="101" alt="Fresh Flowers"></a>
+    <nav class="ft__nav" aria-label="Сторінки">
+      <a href="~/katalog/">Каталог</a>
+      <a href="~/dostavka/">Доставка й оплата</a>
+      <a href="~/koshyk/">Кошик</a>
+    </nav>
+    <div class="ft__contacts">
+      <a href="tel:+380678000797" data-of-contact="tel">+38 067 8000-797</a>
+      <a href="https://www.instagram.com/fresh_flowers_/" data-of-contact="instagram">Instagram @fresh_flowers_</a>
+      <p>Щодня 08:00–20:00, доставка по Тернополю та області</p>
+    </div>
+  </div>
+</footer>
