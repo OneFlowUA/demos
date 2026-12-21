@@ -1,1 +1,35 @@
-[]
+[
+  {
+    "slug": "fresh-flowers-ternopil",
+    "lead_id": null,
+    "name": "Fresh Flowers",
+    "city": "Тернопіль",
+    "niche": "florist",
+    "arm": "concept",
+    "test": true,
+    "channel": "instagram",
+    "created": "2026-12-21",
+    "expires": "2027-01-20",
+    "status": "active",
+    "url": "https://demo.oneflow.com.ua/fresh-flowers-ternopil/",
+    "fonts": [
+      "Cormorant Garamond",
+      "Manrope"
+    ],
+    "accent": "#2E6B34",
+    "design": {
+      "archetype": "catalog-first",
+      "palette": [
+        "#FBF8F4",
+        "#2E6B34",
+        "#141414",
+        "#F3E4E1"
+      ],
+      "typePair": "Cormorant Garamond + Manrope",
+      "hero": "їхній заголовок «Даруйте емоції…» великим serif, поруч вертикальне фото букета з їхнього сайту; одразу під ним — вибір за бюджетом",
+      "signature": "перемикач бюджету над букетами (діапазони з їхнього каталогу 800–18 500 грн)",
+      "tone": "теплий, трохи поетичний, на «ви» — як на їхньому сайті"
+    },
+    "updated": "2026-12-21"
+  }
+]
